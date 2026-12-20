@@ -1,27 +1,30 @@
-# gh-demo
+# short-video-scripts
 
-GitHub 工作流示例项目。
+短视频脚本工作流示例项目。
 
-验证五个环节：建仓、提交、推送、PR、审查。
+服务电商短视频业务。脚本结构：钩子 → 正文 → 行动号召。
 
 ## 目录结构
 
-- `scripts/hello.py` — 示例脚本
-- `.gitignore` — 忽略规则
+- `scripts/generate_script.py` — 脚本生成器
+- `templates/script_template.md` — 脚本模板
+- `data/products.csv` — 商品数据
 
-## 运行方法
+## 使用方法
 
 ```bash
-python scripts/hello.py
+python scripts/generate_script.py --product "无线耳机" --price 199
 ```
+
+输出脚本骨架。人工润色后拍摄。
 
 ## 工作流
 
-1. 建仓
-2. 推送文件
-3. 开分支
-4. 提 PR
-5. 审查合并
+1. 填商品数据
+2. 生成脚本骨架
+3. 人工润色
+4. 拍摄剪辑
+5. 发布复盘
 
 ---
 
