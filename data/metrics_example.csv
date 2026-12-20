@@ -1,17 +1,3 @@
-# 视频数据复盘表
-
-每条记录一个视频的发布数据。
-
-## 字段
-
-- video_id：视频编号
-- views：播放量
-- likes：点赞数
-- comments：评论数
-- shares：转发数
-- sales：带货单量
-
-## 示例
-
+video_id,views,likes,comments,shares,sales
 video_001,125000,3200,180,95,42
 video_002,98000,2100,95,60,28
